@@ -51,7 +51,7 @@ const AdminLoginPage = () => {
                   id="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="admin@gmail.com"
+                  placeholder="login"
                   className="form-input"
                   required
                   disabled={isLoading}
@@ -65,7 +65,7 @@ const AdminLoginPage = () => {
                   id="password"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  placeholder="admin1234"
+                  placeholder="password"
                   className="form-input"
                   required
                   disabled={isLoading}
@@ -79,14 +79,6 @@ const AdminLoginPage = () => {
               >
                 {isLoading ? "Logging in..." : "Login"}
               </button>
-
-              <div className="demo-credentials">
-                <p>
-                  <strong>Demo Credentials:</strong>
-                </p>
-                <p>Email: admin@gmail.com</p>
-                <p>Password: admin1234</p>
-              </div>
             </form>
           </div>
         </div>

@@ -6,8 +6,8 @@ const ADMIN_KEY = 'portfolio_admin_auth';
 
 // Mock admin credentials
 const ADMIN_CREDENTIALS = {
-  email: 'admin@gmail.com',
-  password: 'admin1234'
+  email: 'rayimbek@gmail.com',
+  password: 'rayim7762'
 };
 
 // Contact Messages CRUD operations
